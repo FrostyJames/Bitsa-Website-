@@ -30,7 +30,7 @@ export default function Footer() {
               <span className="text-2xl font-bold">BITSA</span>
             </div>
             <p className="text-gray-400 leading-relaxed">
-              Business Information Technology Student Association - Building tomorrow's tech leaders, today.
+              Bachelor Information Technology Student Association - Building tomorrow's tech leaders, today.
             </p>
           </div>
 
@@ -79,7 +79,7 @@ export default function Footer() {
 
         <div className="border-t border-gray-800 pt-8 text-center">
           <p className="text-gray-400">
-            &copy; {currentYear} BITSA - Business Information Technology Student Association. All rights reserved.
+            &copy; {currentYear} BITSA - Bachelor Information Technology Student Association. All rights reserved.
           </p>
         </div>
       </div>
